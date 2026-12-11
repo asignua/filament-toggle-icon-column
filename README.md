@@ -20,7 +20,7 @@ and, unlike the core editable columns, a model-policy check.
 
 The column renders as a single clickable icon in the table cell (check-circle / x-circle by default), in light and dark mode:
 
-![List](https://raw.githubusercontent.com/asignua/filament-toggle-icon-column/v1.0.2/art/list.jpg)
+![A products table with clickable icon columns: Published (check), Featured (star) and Archived (box)](https://raw.githubusercontent.com/asignua/filament-toggle-icon-column/v1.0.2/art/list.jpg)
 
 ![List, dark mode](https://raw.githubusercontent.com/asignua/filament-toggle-icon-column/v1.0.2/art/list-dark.jpg)
 
